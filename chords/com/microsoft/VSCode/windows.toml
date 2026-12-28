@@ -1,0 +1,21 @@
+name = 'VSCode'
+executables = ['Code.exe', 'Code - Insiders.exe']
+
+[[import]]
+file = 'vscode.desktop.toml'
+
+[chords]
+'fpr' = { name = 'File: Copy Relative Path', shortcut = 'ctrl+k ctrl+shift+c' }
+'frp' = { name = 'File: Relative Path', shortcut = 'ctrl+k ctrl+shift+c' }
+'fm' = { name = 'File: Format', shortcut = 'shift+alt+f' }
+'hb' = { name = 'History: Back', shortcut = 'alt+left' }
+'hf' = { name = 'History: Forward', shortcut = 'alt+right' }
+'po' = { name = 'Panel: Open', shortcut = 'ctrl+q' }
+'pf' = { name = 'Panel: Forward', shortcut = 'ctrl+q' }
+'pb' = { name = 'Panel: Back', shortcut = 'ctrl+shift+q' }
+'eq' = { name = 'Editor: Quit', shortcut = 'ctrl+f4' }
+'cdp' = { name = 'Code: Definition Peek', shortcut = 'alt+f12' }
+'ccb' = { name = 'Code: Comment Block', shortcut = 'shift+alt+a' }
+'ncf' = { name = 'Notebook Cell: Format', shortcut = 'shift+alt+f' }
+'ach' = { name = 'Accessibility: Help', shortcut = 'alt+f1' }
+'av' = { name = 'Accessibility View', shortcut = 'alt+f2' }

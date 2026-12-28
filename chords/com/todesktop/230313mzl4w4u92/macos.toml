@@ -1,0 +1,5 @@
+# https://forum.cursor.com/t/cursor-bundle-identifier/779
+name = 'Cursor'
+
+[[import]]
+file = 'com/microsoft/VSCode/macos.toml'

@@ -1,0 +1,28 @@
+name = 'VSCode'
+executables = ['code', 'code-insiders']
+
+[[import]]
+file = 'vscode.desktop.toml'
+
+[on.command]
+file = 'vscode-command.js'
+
+[chords]
+'fpr' = { name = 'File: Copy Relative Path', shortcut = 'ctrl+shift+alt+c' }
+'frp' = { name = 'File: Relative Path', shortcut = 'ctrl+shift+alt+c' }
+'fm' = { name = 'File: Format', shortcut = 'ctrl+shift+i' }
+'hb' = { name = 'History: Back', shortcut = 'ctrl+alt+-' }
+'hf' = { name = 'History: Forward', shortcut = 'ctrl+shift+-' }
+'po' = { name = 'Panel: Open', '@input:command' = ['workbench.action.quickOpenView'] }
+'pf' = { name = 'Panel: Forward', '@input:command' = [
+  'workbench.action.quickOpenNavigateNextInViewPicker',
+] }
+'pb' = { name = 'Panel: Back', '@input:command' = [
+  'workbench.action.quickOpenNavigatePreviousInViewPicker',
+] }
+'eq' = { name = 'Editor: Quit', shortcut = 'ctrl+w' }
+'cdp' = { name = 'Code: Definition Peek', shortcut = 'ctrl+shift+f10' }
+'ccb' = { name = 'Code: Comment Block', shortcut = 'ctrl+shift+a' }
+'ncf' = { name = 'Notebook Cell: Format', shortcut = 'ctrl+shift+i' }
+'ach' = { name = 'Accessibility: Help', '@input:command' = ['editor.action.accessibilityHelp'] }
+'av' = { name = 'Accessibility View', '@input:command' = ['editor.action.accessibleView'] }

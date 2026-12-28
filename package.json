@@ -1,0 +1,19 @@
+{
+  "name": "@keychord/chords-vscode",
+  "displayName": "VSCode",
+  "version": "0.0.1",
+  "description": "Chords for VSCode and its forks, including Cursor.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KeyChord/chords-vscode"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "bun test --isolate"
+  },
+  "devDependencies": {
+    "@keychord/chordtest": "workspace:*",
+    "@keychord/config": "catalog:",
+    "@keychord/tsconfig": "catalog:"
+  }
+}
